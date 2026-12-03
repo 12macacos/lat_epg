@@ -1,0 +1,45 @@
+name: Actualizar EPG
+
+on:
+  schedule:
+    - cron: "30 8 * * *"      # todos los días 08:30 UTC (05:30 en Chile)
+  workflow_dispatch: {}        # botón "Run workflow" para correrlo a mano
+  push:
+    paths: ["canales_epg.json", "armar_epg.py", ".github/workflows/epg.yml"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Armar EPG
+        run: python armar_epg.py --lista canales_epg.json --out sitio
+      - name: Dejar archivos publicables
+        run: rm -f sitio/canales_epg.json && echo "<h1>EPG</h1><a href='epg.xml.gz'>epg.xml.gz</a> | <a href='epg_reporte.txt'>reporte</a>" > sitio/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: sitio
+
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
