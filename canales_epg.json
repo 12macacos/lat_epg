@@ -1,0 +1,2432 @@
+[
+ {
+  "nombre": "Discovery Channel Latin America (1080p)",
+  "id": "DiscoveryChannelLatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Discovery World (1080p)",
+  "id": "DiscoveryWorld.us@LatinAmerica",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Discovery Science Latin America (720p)",
+  "id": "DiscoveryScienceLatinAmerica.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Discovery Theater Latin America (1080p)",
+  "id": "DiscoveryTheaterLatinAmerica.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Discovery Home & Health Latin America South",
+  "id": "DiscoveryHomeHealthLatinAmerica.mx@South",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "National Geographic Latin America (1080p)",
+  "id": "NationalGeographicLatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "History Latin America (1080p)",
+  "id": "HistoryLatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "History 2 Latin America (1080p)",
+  "id": "History2LatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Animal Planet Latin America (1080p)",
+  "id": "AnimalPlanetLatinAmerica.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Investigation Discovery Latin America South",
+  "id": "InvestigationDiscoveryLatinAmerica.us@South",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "A&E Latin America (1080p)",
+  "id": "AELatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "TLC Latin America (1080p)",
+  "id": "TLCLatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "HGTV Latin America (1080p)",
+  "id": "HGTVLatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "El Gourmet (1080p)",
+  "id": "ElGourmet.ar@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Food Network Latin America (1080p)",
+  "id": "FoodNetworkLatinAmerica.us@Panregional",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Gusto TV (1080p)",
+  "id": "GustoTV.ca@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Encuentro (720p)",
+  "id": "Encuentro.ar@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Documentales",
+  "id": "PlutoTVDocumentales.us@LatAm",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5ddc503ac7ef120009b101a2"
+ },
+ {
+  "nombre": "Pluto TV Historia (United States) LatAm",
+  "id": "PlutoTVHistoria.us@LatAm",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5de5758e1a30dc00094fcd6c"
+ },
+ {
+  "nombre": "Pluto TV Naturaleza",
+  "id": "PlutoTVNaturaleza.us@LatAm",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5dd85eac039bba0009e86d1d"
+ },
+ {
+  "nombre": "Pluto TV Misterios LatAm",
+  "id": "PlutoTVMisterios.us@LatAm",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5dcde2f53449c50009b2b4dc"
+ },
+ {
+  "nombre": "Pluto TV Historias de Ultratumba",
+  "id": "PlutoTVHistoriasdeUltratumba.us@LatAm",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5f4d3696d938c900072679fd"
+ },
+ {
+  "nombre": "NatureTime LATAM (684p)",
+  "id": "NatureTime.ca@LATAM",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "681ba2729624e6275efe0044"
+ },
+ {
+  "nombre": "Smithsonian Channel Pluto TV LatAm",
+  "id": "SmithsonianChannelPlutoTV.us@LatAm",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "63a084934734f30007457b2c"
+ },
+ {
+  "nombre": "Pluto TV Vida Real LatAm",
+  "id": "PlutoTVVidaReal.us@LatAm",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5df265697ec3510009df1ef0"
+ },
+ {
+  "nombre": "Pluto TV Aliens",
+  "id": "PlutoTVAliens.us@BR",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "6806d65e84f24b70109485fa"
+ },
+ {
+  "nombre": "Sun Channel (720p)",
+  "id": "SunChannel.ve@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "DroneTV (1080p)",
+  "id": "DroneTV.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "WildEarth (1080p)",
+  "id": "WildEarth.za@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Superyacht TV (1080p)",
+  "id": "SuperyachtTV.mc@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "CGTN Documentary (1080p)",
+  "id": "CGTNDocumentary.cn@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "China Travel (1080p)",
+  "id": "ChinaTravel.cn@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Discovering China (1080p)",
+  "id": "DiscoveringChina.cn@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "DocuBox",
+  "id": "DocuBox.nl@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "HBO Latin America SD (1080p)",
+  "id": "HBOLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "HBO 2 Latin America HD (1080p)",
+  "id": "HBO2LatinAmerica.us@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "HBO+ Latin America (1080p)",
+  "id": "HBOPlusLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "HBO Signature Latin America",
+  "id": "HBOSignatureLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "HBO Xtreme Latin America",
+  "id": "HBOXtremeLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "HBO Family Latin America (1080p)",
+  "id": "HBOFamilyLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "HBO Mundi Latin America",
+  "id": "HBOMundiLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "TNT Latin America (1080p)",
+  "id": "TNTLatinAmerica.us@Center",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "TNT Series Latin America (1080p)",
+  "id": "TNTSeriesLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Space (1080p)",
+  "id": "Space.ar@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "AMC Latin America (1080p)",
+  "id": "AMCLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "AMC Series Latin America (1080p)",
+  "id": "AMCSeriesLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "AXN Latin America (1080p)",
+  "id": "AXNLatinAmerica.us@CentralAmerica",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Warner Channel (720p)",
+  "id": "WarnerChannel.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Sony Channel Andes (1080p)",
+  "id": "SonyChannelAndes.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Sony Movies Latin America (720p)",
+  "id": "SonyMoviesLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Universal TV Latin America (1080p)",
+  "id": "UniversalTVLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Studio Universal Latin America (1080p)",
+  "id": "StudioUniversalLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cinecanal (1080p)",
+  "id": "Cinecanal.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cinemax Latin America (720p)",
+  "id": "CinemaxLatinAmerica.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Golden (1080p)",
+  "id": "Golden.mx@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Golden Edge (1080p)",
+  "id": "GoldenEdge.mx@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Golden Premier (1080p)",
+  "id": "GoldenPremier.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Golden Premier 2 (1080p)",
+  "id": "GoldenPremier2.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "TCM Latin America Chile (1080p)",
+  "id": "TCMLatinAmerica.us@Chile",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Star Channel Latin America (1080p)",
+  "id": "StarChannelLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Star Channel (Chile) (720p)",
+  "id": "StarChannel.cl@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Europa Europa (1080p)",
+  "id": "EuropaEuropa.ar@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Film & Arts (1080p)",
+  "id": "FilmArts.ar@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "FILMBOX+ Festival HD (1080p)",
+  "id": "FILMBOXPlusFestival.pl@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "CINDIE TV (1080p)",
+  "id": "CINDIETV.br@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "DUST (1080p)",
+  "id": "DUST.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Panico (576p)",
+  "id": "Panico.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Movistar Plus (576p)",
+  "id": "MovistarPlus.pe@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "TVE Star HD (1080p)",
+  "id": "TVEStar.es@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "De Pelicula Latin America (1080p)",
+  "id": "DePeliculaLatinAmerica.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "De Pelicula Plus (1080p)",
+  "id": "DePeliculaPlus.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Claro Cinema (1080p)",
+  "id": "ClaroCinema.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "CineLatino (720p)",
+  "id": "CineLatino.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Adrenalina Pura TV (720p)",
+  "id": "AdrenalinaPuraTV.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": "61b793ccf571b80007b7a610"
+ },
+ {
+  "nombre": "Cine Adrenalina",
+  "id": "CineAdrenalina.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": "5d8d164d92e97a5e107638d2"
+ },
+ {
+  "nombre": "Cine Terror LatAm",
+  "id": "CineTerror.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dcddf1ed95e740009fef7ab"
+ },
+ {
+  "nombre": "Xtrema Terror",
+  "id": "XtremaTerror.ar@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Xtrema Accion",
+  "id": "XtremaAccion.ar@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Xtrema Cine Clasico",
+  "id": "XtremaCineClasico.ar@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Popcorn Central (1080p)",
+  "id": "PopcornCentral.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Az Cinema (1080p)",
+  "id": "AzCinema.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "MultiPremier (1080p)",
+  "id": "MultiPremier.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cine Familiar (1080p)",
+  "id": "CineFamiliar.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cine Hispano (1080p)",
+  "id": "CineHispano.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cine Premiere",
+  "id": "CinePremiere.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": "5cf968040ab7d8f181e6a68b"
+ },
+ {
+  "nombre": "Cine Premium (1080p)",
+  "id": "CinePremium.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Maxcine (720p)",
+  "id": "Maxcine.us@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Maxcine 2 (720p)",
+  "id": "Maxcine2.us@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Maxcine Comedy (720p)",
+  "id": "MaxcineComedy.us@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Maxcine Family (720p)",
+  "id": "MaxcineFamily.us@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mega Cine TV (1080p)",
+  "id": "MegaCineTV.do@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Star Trek LatAm",
+  "id": "StarTrek.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5ec5761aabe4690007f6e047"
+ },
+ {
+  "nombre": "MacGyver LatAm",
+  "id": "MacGyver.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "63eb95baa99571000898a078"
+ },
+ {
+  "nombre": "The Walking Dead en Espanol (720p)",
+  "id": "TheWalkingDeadenEspanol.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": "5e82bb378601b80007b4bd78"
+ },
+ {
+  "nombre": "CSI en espanol",
+  "id": "CSIenespanol.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": "604928d54a4f730007ff76bc"
+ },
+ {
+  "nombre": "CSI: Miami LatAm",
+  "id": "CSIMiami.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "63eb9255c111bc0008fe6ec4"
+ },
+ {
+  "nombre": "NCIS LatAm",
+  "id": "NCIS.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "63eb947c4e83e70008ab877b"
+ },
+ {
+  "nombre": "Numeros",
+  "id": "Numeros.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "67f960680072d6b187a0682e"
+ },
+ {
+  "nombre": "Investiga",
+  "id": "Investiga.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dcde27ffae9520009c0c75a"
+ },
+ {
+  "nombre": "Mega Extreno HD (720p)",
+  "id": "MegaExtrenoHD.us@HD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cine Amor",
+  "id": "CineAmor.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": "5f5136317aedfb0007016f93"
+ },
+ {
+  "nombre": "MyTime Movie Network (Mexico) (720p)",
+  "id": "MyTimeMovieNetwork.mx@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Latina Clasicos (1080p)",
+  "id": "LatinaClasicos.pe@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "TeleNostalgia (1080p)",
+  "id": "TeleNostalgia.co@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Diff'rent Strokes Arnold",
+  "id": "DiffrentStrokesArnold.us@Brazil",
+  "grupo": "Cine y Series",
+  "pluto": "61f1d27a189ed10007b7393e"
+ },
+ {
+  "nombre": "Pluto TV A La Mexicana",
+  "id": "PlutoTVALaMexicana.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dfcde52d28b09000a42d7a2"
+ },
+ {
+  "nombre": "Pluto TV Cine Accion",
+  "id": "PlutoTVCineAccion.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dcb62e63d4d8f0009f36881"
+ },
+ {
+  "nombre": "Pluto TV Cine Clasico",
+  "id": "PlutoTVCineClasico.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "609059dc63be6e0007b4eca6"
+ },
+ {
+  "nombre": "Pluto TV Cine Comedia (United States) LatAm",
+  "id": "PlutoTVCineComedia.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dcdde78f080d900098550e4"
+ },
+ {
+  "nombre": "Pluto TV Cine Comedia Romantica",
+  "id": "PlutoTVCineComediaRomantica.us@BR",
+  "grupo": "Cine y Series",
+  "pluto": "62545ed3dab4380007582f7c"
+ },
+ {
+  "nombre": "Pluto TV Cine Crimen",
+  "id": "PlutoTVCineCrimen.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "624af40c004f8000079b784d"
+ },
+ {
+  "nombre": "Pluto TV Cine Drama LatAm",
+  "id": "PlutoTVCineDrama.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dcddfcb229eff00091b6bdf"
+ },
+ {
+  "nombre": "Pluto TV Cine Estelar",
+  "id": "PlutoTVCineEstelar.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dcde437229eff00091b6c30"
+ },
+ {
+  "nombre": "Pluto TV Cine Familia LatAm",
+  "id": "PlutoTVCineFamilia.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dd6ddb30a1d8a000908ed4c"
+ },
+ {
+  "nombre": "Pluto TV Cine Inspirador",
+  "id": "PlutoTVCineInspirador.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "6806d519fea7414f33f57016"
+ },
+ {
+  "nombre": "Pluto TV Cine Romance LatAm",
+  "id": "PlutoTVCineRomance.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dd7ea2aeab5230009986735"
+ },
+ {
+  "nombre": "Pluto TV Nuestro Cine",
+  "id": "PlutoTVNuestroCine.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5defde6d6c07b50009cf0757"
+ },
+ {
+  "nombre": "Pluto TV Sci-Fi LatAm",
+  "id": "PlutoTVSciFi.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5f2817d3d7573a00080f9175"
+ },
+ {
+  "nombre": "Pluto TV Series de Accion",
+  "id": "PlutoTVSeriesdeAccion.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "6479ff1c17f5e10008ad2797"
+ },
+ {
+  "nombre": "Pluto TV Series de Comedia",
+  "id": "PlutoTVSeriesdeComedia.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "655f626d57fe4a00085c7c3e"
+ },
+ {
+  "nombre": "Pluto TV Series de Crimen",
+  "id": "PlutoTVSeriesdeCrimen.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "655f62ff954b020008c91ec6"
+ },
+ {
+  "nombre": "Pluto TV Series de Drama",
+  "id": "PlutoTVSeriesdeDrama.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "655f636d954b020008c93299"
+ },
+ {
+  "nombre": "Pluto TV Series de Otros Continentes",
+  "id": "PlutoTVSeriesdeOtrosContinentes.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "6806d570c178637410ae4962"
+ },
+ {
+  "nombre": "Pluto TV Series de Sci-Fi",
+  "id": "PlutoTVSeriesdeSciFi.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "65662f8a2c46f300088a84cc"
+ },
+ {
+  "nombre": "Pluto TV Dramas Coreanos",
+  "id": "PlutoTVDramasCoreanos.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "6185a9a88b2ce30007de5128"
+ },
+ {
+  "nombre": "Pluto TV Dramas Coreanos Teen",
+  "id": "PlutoTVDramasCoreanosTeen.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "6661d5424b10960008599fa3"
+ },
+ {
+  "nombre": "Pluto TV Terror Trash",
+  "id": "PlutoTVTerrorTrash.us@BR",
+  "grupo": "Cine y Series",
+  "pluto": "66aa67493a4ad2000806d91b"
+ },
+ {
+  "nombre": "Pluto TV Retro",
+  "id": "PlutoTVRetro.us@BR",
+  "grupo": "Cine y Series",
+  "pluto": "5f1212ad1728050007a523b8"
+ },
+ {
+  "nombre": "Pluto TV Series",
+  "id": "PlutoTVSeries.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5dcde1317578340009b751d0"
+ },
+ {
+  "nombre": "The New Detectives LatAm",
+  "id": "TheNewDetectives.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5ea71d48af1d0b0007d837f4"
+ },
+ {
+  "nombre": "Cartoon Network Latin America North Atlantic (1080p)",
+  "id": "CartoonNetworkLatinAmerica.us@NorthAtlantic",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cartoon Cartoons (720p)",
+  "id": "CartoonCartoons.us@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cartoonito Latin America (1080p)",
+  "id": "CartoonitoLatinAmerica.us@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Tooncast (1080p)",
+  "id": "Tooncast.us@Panregional",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Disney Channel Latin America (1080p)",
+  "id": "DisneyChannelLatinAmerica.ar@Panregional",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Disney Jr. Latin America (1080p)",
+  "id": "DisneyJrLatinAmerica.ar@North",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Nickelodeon Latin America (1080p)",
+  "id": "NickelodeonLatinAmerica.us@Panregional",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Nick Jr. Latin America (1080p)",
+  "id": "NickJrLatinAmerica.us@Panregional",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Nickelodeon Clasico (720p)",
+  "id": "NickelodeonClasico.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "6824cda00101510f9eeaa011"
+ },
+ {
+  "nombre": "Nickelodeon Toons LatAm (720p)",
+  "id": "NickelodeonToons.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "645952687cb4b100084ed52e"
+ },
+ {
+  "nombre": "Nickelodeon Teen LatAm (720p)",
+  "id": "NickelodeonTeen.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5fab09a8749b1a00077d35d2"
+ },
+ {
+  "nombre": "Discovery Kids Latin America (1080p)",
+  "id": "DiscoveryKidsLatinAmerica.us@Panregional",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "DreamWorks Channel Latin America (1080p)",
+  "id": "DreamWorksChannelLatinAmerica.us@Panregional",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Comedy Central Latin America (1080p)",
+  "id": "ComedyCentralLatinAmerica.us@Panregional",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Distrito Comedia (1080p)",
+  "id": "DistritoComedia.mx@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "bitMe Latin America (1080p)",
+  "id": "bitMeLatinAmerica.mx@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Anime LatAm",
+  "id": "PlutoTVAnime.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5dcde17bf6591d0009839e02"
+ },
+ {
+  "nombre": "Naruto Shippuden",
+  "id": "NarutoShippuden.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "64c92f965580090008084968"
+ },
+ {
+  "nombre": "One Piece LatAm",
+  "id": "OnePiece.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5ff4b9ccf938f8000779eb99"
+ },
+ {
+  "nombre": "Las Tortugas Ninja (720p)",
+  "id": "LasTortugasNinja.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "63dd5d7a4e83e700088fbca8"
+ },
+ {
+  "nombre": "Avatar: La Leyenda de Aang",
+  "id": "AvatarLaLeyendadeAang.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "6759ee82bd523200083b4f0f"
+ },
+ {
+  "nombre": "Bob Esponja Pantalones Cuadrados (720p)",
+  "id": "BobEsponjaPantalonesCuadrados.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "6254598f5083f800076d8563"
+ },
+ {
+  "nombre": "Hey Arnold!",
+  "id": "HeyArnold.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "66c79221b1a34600087e264d"
+ },
+ {
+  "nombre": "Rugrats",
+  "id": "Rugrats.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5ea7215005d66d0007e8128a"
+ },
+ {
+  "nombre": "Daria",
+  "id": "Daria.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "62d0895ebe7a970008785244"
+ },
+ {
+  "nombre": "Kenan & Kel",
+  "id": "KenanKel.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5fcea93ffcf94500071c4b2f"
+ },
+ {
+  "nombre": "El Chavo TV (720p)",
+  "id": "ElChavoTV.mx@HD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Comedy Central South Park LatAm",
+  "id": "ComedyCentralSouthPark.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "609ae5cd48d3200007b0a98e"
+ },
+ {
+  "nombre": "South Park: Coleccion Cartman",
+  "id": "SouthParkColeccionCartman.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "65df731cec9fda0008b7aa8d"
+ },
+ {
+  "nombre": "South Park: Coleccion Kenny",
+  "id": "SouthParkColeccionKenny.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "65df7272ec9fda0008b7a970"
+ },
+ {
+  "nombre": "South Park: Coleccion Kyle",
+  "id": "SouthParkColeccionKyle.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "65df73520d4561000817c29b"
+ },
+ {
+  "nombre": "South Park: Coleccion Stan",
+  "id": "SouthParkColeccionStan.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "65df72db18036500081a8292"
+ },
+ {
+  "nombre": "MTV Ridiculousness LatAm (720p)",
+  "id": "MTVRidiculousness.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5e98a911c881310007d7aae2"
+ },
+ {
+  "nombre": "Pluto TV Humor",
+  "id": "PlutoTVHumor.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5e8397936791b30007ebb5a7"
+ },
+ {
+  "nombre": "Pluto TV Junior LatAm",
+  "id": "PlutoTVJunior.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5dcde2ac4bc6c500094ab45b"
+ },
+ {
+  "nombre": "Pluto TV Kids LatAm",
+  "id": "PlutoTVKids.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5dd6dae8ce788b0009eaf77b"
+ },
+ {
+  "nombre": "Nick Jr. Club (United States) LatAm (720p)",
+  "id": "NickJrClub.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5ddd7cb2cbb9010009b4fe32"
+ },
+ {
+  "nombre": "Pakapaka (1080p)",
+  "id": "Pakapaka.ar@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Plim Plim (1080p)",
+  "id": "PlimPlim.ar@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "MAX Anime (1080p)",
+  "id": "MAXAnime.ve@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Xtrema Cartoons",
+  "id": "XtremaCartoons.ar@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Comedy Central Pluto TV LatAm",
+  "id": "ComedyCentralPlutoTV.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "5ffcc21a432945000762d06b"
+ },
+ {
+  "nombre": "iCarly LatAm",
+  "id": "iCarly.us@LatAm",
+  "grupo": "Animación y Comedia",
+  "pluto": "620ff0a01f9e8700076c6f9d"
+ },
+ {
+  "nombre": "MTV Latin America (1080p)",
+  "id": "MTVLatinAmerica.us@Panregional",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "MTV Rocks LatAm",
+  "id": "MTVRocks.us@LatAm",
+  "grupo": "Música",
+  "pluto": "66a01b52a4ee27000808ea36"
+ },
+ {
+  "nombre": "MTV Classic LatAm (720p)",
+  "id": "MTVClassic.us@LatAm",
+  "grupo": "Música",
+  "pluto": "66a11a21a79dea0008aa90ca"
+ },
+ {
+  "nombre": "MTV Biggest Pop LatAm (1080p)",
+  "id": "MTVBiggestPop.us@LatAm",
+  "grupo": "Música",
+  "pluto": "6047fabfce6e8e00070bcc9f"
+ },
+ {
+  "nombre": "MTV Flow Latino LatAm (720p)",
+  "id": "MTVFlowLatino.us@LatAm",
+  "grupo": "Música",
+  "pluto": "62b218fc511d4b00070ddc0c"
+ },
+ {
+  "nombre": "MTV Pluto TV LatAm (720p)",
+  "id": "MTVPlutoTV.us@LatAm",
+  "grupo": "Música",
+  "pluto": "5fab088b3279760007d4e4fd"
+ },
+ {
+  "nombre": "MTV (France) (720p)",
+  "id": "MTV.fr@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "MTV (India) International (576p)",
+  "id": "MTV.in@International",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "MCM Pop",
+  "id": "MCMPop.fr@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "MCM Top (France)",
+  "id": "MCMTop.fr@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "V Classic TV (1080p)",
+  "id": "VClassicTV.cl@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Rewind TV (1080p)",
+  "id": "RewindTV.cl@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Retromusica Television (720p)",
+  "id": "RetromusicaTelevision.cl@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Lamore Rock Show WebTV (720p)",
+  "id": "LamoreRockShowWebTV.br@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "HTV (720p)",
+  "id": "HTV.us@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "TeleHit (1080p)",
+  "id": "TeleHit.mx@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Telehit Musica",
+  "id": "TelehitMusica.mx@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Claro Musica TV (1080p)",
+  "id": "ClaroMusicaTV.co@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Dance FM (720p)",
+  "id": "DanceFM.cl@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Allegro HD (1080p)",
+  "id": "AllegroHD.ar@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Quiero Musica en mi Idioma (1080p)",
+  "id": "QuieroMusicaenmiIdioma.ar@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "MusicTop (1080p)",
+  "id": "MusicTop.ar@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Stingray TikTok Radio (1080p)",
+  "id": "StingrayTikTokRadio.ca@HD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Bandamax (1080p)",
+  "id": "Bandamax.mx@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mi Musica Popular (1080p)",
+  "id": "MiMusicaPopular.us@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mi Musica Reggaeton (1080p)",
+  "id": "MiMusicaReggaeton.us@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mi Musica Romantica (1080p)",
+  "id": "MiMusicaRomantica.us@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mi Musica Salsa (1080p)",
+  "id": "MiMusicaSalsa.us@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mi Musica Hits (720p)",
+  "id": "MiMusicaHits.us@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN Latin America (1080p)",
+  "id": "ESPNLatinAmerica.us@South",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN 2 Latin America Colombia (1080p)",
+  "id": "ESPN2LatinAmerica.us@Colombia",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN 3 Latin America (1080p)",
+  "id": "ESPN3LatinAmerica.us@South",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN 4 Latin America (1080p)",
+  "id": "ESPN4LatinAmerica.us@South",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN 5 Latin America (1080p)",
+  "id": "ESPN5LatinAmerica.us@South",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN 6 Latin America (1080p)",
+  "id": "ESPN6LatinAmerica.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN 7 Latin America (1080p)",
+  "id": "ESPN7LatinAmerica.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN Premium HD (1080p)",
+  "id": "ESPNPremium.ar@HD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "TNT Sports (Chile) (480p)",
+  "id": "TNTSports.cl@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "TNT Sports Premium ArgentinaHD (1080p)",
+  "id": "TNTSportsPremium.cl@ArgentinaHD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "TNT Sports (Argentina) SD (576p)",
+  "id": "TNTSports.ar@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "DSports (1080p)",
+  "id": "DSports.us@Panregional",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "DSports 2",
+  "id": "DSports2.us@Panregional",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "TyC Sports (1080p)",
+  "id": "TyCSports.ar@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Fox Sports (1080p)",
+  "id": "FoxSports.ar@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Claro Sports (1080p)",
+  "id": "ClaroSports.mx@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "TUDN (Mexico) (1080p)",
+  "id": "TUDN.mx@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "FIFA+ Hispanic America (720p)",
+  "id": "FIFAPlus.uk@HispanicAmerica",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Peleas",
+  "id": "PlutoTVPeleas.us@LatAm",
+  "grupo": "Deportes",
+  "pluto": "5e98b0447665f200078caded"
+ },
+ {
+  "nombre": "Pluto TV Deportes",
+  "id": "PlutoTVDeportes.us@LatAm",
+  "grupo": "Deportes",
+  "pluto": "5dcde07af1c85b0009b18651"
+ },
+ {
+  "nombre": "Pluto TV E-Sports",
+  "id": "PlutoTVESports.us@LatAm",
+  "grupo": "Deportes",
+  "pluto": "5ff3934600d4c7000733ff49"
+ },
+ {
+  "nombre": "Red Bull TV ES (1080p)",
+  "id": "RedBullTV.at@ES",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Golf Channel Latin America (1080p)",
+  "id": "GolfChannelLatinAmerica.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Racer Network (1080p)",
+  "id": "RacerNetwork.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Racer Select (1080p)",
+  "id": "RacerSelect.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Motorvision (1080i)",
+  "id": "Motorvision.de@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Discovery Turbo Latin America (1080p)",
+  "id": "DiscoveryTurboLatinAmerica.us@Panregional",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "FloRacing (1080p)",
+  "id": "FloRacing.us@HD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Turbo",
+  "id": "PlutoTVTurbo.us@BR",
+  "grupo": "Deportes",
+  "pluto": "6014761dfb91870008ea6463"
+ },
+ {
+  "nombre": "Pluto TV Velocidad",
+  "id": "PlutoTVVelocidad.us@LatAm",
+  "grupo": "Deportes",
+  "pluto": "5dd6dc7480e3550009133d4a"
+ },
+ {
+  "nombre": "Garage TV Latin America",
+  "id": "GarageTVLatinAmerica.ar@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "wedotv Cars (720p)",
+  "id": "wedotvCars.ch@INT",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "DeporTV (1080p)",
+  "id": "DeporTV.ar@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "CNN en Espanol (1080p)",
+  "id": "CNNenEspanol.us@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "DW Espanol (1080p)",
+  "id": "DW.de@Espanol",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Euronews Spanish (1080p)",
+  "id": "EuronewsSpanish.fr@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "France 24 Spanish (1080p)",
+  "id": "France24.fr@Spanish",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "24 Horas (720p)",
+  "id": "24Horas.es@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "TVE Internacional America (720p)",
+  "id": "TVEInternacionalAmerica.es@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Telefe (1080p)",
+  "id": "Telefe.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "El Trece (1080p)",
+  "id": "ElTrece.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "El Nueve (1080p)",
+  "id": "ElNueve.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "America TV (720p)",
+  "id": "AmericaTV.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "TN (1080p)",
+  "id": "TN.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "A24 (1080p)",
+  "id": "A24.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal 26 (Argentina) (1080p)",
+  "id": "Canal26.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Television Publica (1080p)",
+  "id": "TelevisionPublica.ar@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Azteca 7 (1080p)",
+  "id": "Azteca7.mx@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Azteca Uno (1080p)",
+  "id": "AztecaUno.mx@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Las Estrellas (1080p)",
+  "id": "LasEstrellas.mx@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal 5 (Mexico) (1080p)",
+  "id": "Canal5.mx@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Imagen TV (1080p)",
+  "id": "ImagenTV.mx@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "ADN 40 (720p)",
+  "id": "ADN40.mx@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Milenio Television (720p)",
+  "id": "MilenioTelevision.mx@SD",
+  "grupo": "Internacional",
+  "pluto": "652e922db4b047000825f975"
+ },
+ {
+  "nombre": "Canal Once (1080p)",
+  "id": "CanalOnce.mx@HD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "NHK World Premium (720p)",
+  "id": "NHKWorldPremium.jp@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "NHK World-Japan (1080p)",
+  "id": "NHKWorldJapan.jp@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Korean Central Television (1080p) [Not 24/7]",
+  "id": "KoreanCentralTelevision.kp@HD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "KBS World (720p)",
+  "id": "KBSWorld.kr@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Arirang UN (1080p)",
+  "id": "ArirangUN.kr@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Telemundo Internacional (1080p)",
+  "id": "TelemundoInternacional.us@South",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Caracol Internacional (1080p)",
+  "id": "CaracolInternacional.co@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "TVN (Chile) (1080p)",
+  "id": "TVN.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mega (Chile) (1080p)",
+  "id": "Mega.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mega 2 (1080p)",
+  "id": "Mega2.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mega Ficcion (1080p)",
+  "id": "MegaFiccion.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "ChileVision (1080p)",
+  "id": "ChileVision.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal 13 (Chile) (1080p)",
+  "id": "Canal13.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "La Red (720p)",
+  "id": "LaRed.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "TV+ (1080p)",
+  "id": "TVPlus.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Telecanal (720p)",
+  "id": "Telecanal.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Meganoticias Ahora (1080p)",
+  "id": "MeganoticiasAhora.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "T13 En Vivo (1080p)",
+  "id": "T13EnVivo.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "ADN TV (720p)",
+  "id": "ADNTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Bio Bio TV (1080p)",
+  "id": "BioBioTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cooperativa (720p)",
+  "id": "Cooperativa.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Infinita TV (1080p)",
+  "id": "InfinitaTV.ec@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Rock & Pop (1080p)",
+  "id": "RockPop.ar@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pauta (1080p)",
+  "id": "Pauta.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13C (1080p)",
+  "id": "13C.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13E (720p)",
+  "id": "13E.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13P (720p)",
+  "id": "13P.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13T (720p)",
+  "id": "13T.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13 Realities (1080p)",
+  "id": "13Realities.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13 Festival (1080p)",
+  "id": "13Festival.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13 Humor (1080p)",
+  "id": "13Humor.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "13 Kids (1080p)",
+  "id": "13Kids.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "UCV TV (720p)",
+  "id": "UCVTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Via X (576p)",
+  "id": "ViaX.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Zona Latina (576p)",
+  "id": "ZonaLatina.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Agricultura TV (1080p)",
+  "id": "AgriculturaTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Campo Abierto TV (720p)",
+  "id": "CampoAbiertoTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Chile Channel (720p)",
+  "id": "ChileChannel.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal Chilote (720p)",
+  "id": "CanalChilote.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Chiloe Red 25 (720p)",
+  "id": "ChiloeRed25.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Islita TV (1080p)",
+  "id": "IslitaTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal 2 Quellon (1080p) [Not 24/7]",
+  "id": "Canal2Quellon.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Radio Chiloe (720p)",
+  "id": "RadioChiloe.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Osorno TV (1080p)",
+  "id": "OsornoTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal 5 Puerto Montt (720p)",
+  "id": "Canal5PuertoMontt.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "U Los Lagos TV (1080p) [Not 24/7]",
+  "id": "ULosLagosTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Aysen TV (720p)",
+  "id": "AysenTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Coyhaique TV (720p)",
+  "id": "CoyhaiqueTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Polar TV (Chile) (1080p)",
+  "id": "PolarTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "ITV Patagonia (720p)",
+  "id": "ITVPatagonia.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "UMAGTV (720p)",
+  "id": "UMAGTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "El Pinguino TV (720p)",
+  "id": "ElPinguinoTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal 9 Bio-Bio Television (1080p) [Not 24/7]",
+  "id": "Canal9BioBioTelevision.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Concepcion TV (720p)",
+  "id": "ConcepcionTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "El 3 de Conce (1080p)",
+  "id": "El3deConce.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Canal 1 Nuble (1080p)",
+  "id": "Canal1Nuble.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Shows por Stingray (720p)",
+  "id": "PlutoTVShowsporStingray.us@BR",
+  "grupo": "Música",
+  "pluto": "604b91e0692f770007d9f33f"
+ },
+ {
+  "nombre": "Canal Survision Alerce (720p)",
+  "id": "CanalSurvisionAlerce.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Decima TV (720p)",
+  "id": "DecimaTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Mundos Lacustres TV (720p)",
+  "id": "MundosLacustresTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Patagonia Radio TV (720p)",
+  "id": "PatagoniaRadioTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Radio Pudahuel (720p)",
+  "id": "RadioPudahuel.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Radio Duna (720p)",
+  "id": "RadioDuna.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Opinionsur (720p)",
+  "id": "Opinionsur.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Surena TV",
+  "id": "SurenaTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Suyai TV (1080p)",
+  "id": "SuyaiTV.cl@HD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "La Melinkana TV (720p)",
+  "id": "LaMelinkanaTV.cl@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "FX Latin America (1080p)",
+  "id": "FXLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "FX Latin America South",
+  "id": "FXLatinAmerica.us@South",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "USA Network Latin America (1080p)",
+  "id": "USANetworkLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Aventura",
+  "id": "PlutoTVAventura.us@LatAm",
+  "grupo": "Cine y Series",
+  "pluto": "5ddc266f80e3550009136843"
+ },
+ {
+  "nombre": "Pluto TV Bang Bang",
+  "id": "PlutoTVBangBang.us@BR",
+  "grupo": "Cine y Series",
+  "pluto": "663b9dc7cb3ea10008f1a0ce"
+ },
+ {
+  "nombre": "wedotv Big Stories (1080p)",
+  "id": "wedotvBigStories.ch@INT",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Policial",
+  "id": "PlutoTVPolicial.us@BR",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "678fdf9e3de7c8cf948e8824"
+ },
+ {
+  "nombre": "Turismo Travel TV",
+  "id": "TurismoTravelTV.cl@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Classic Arts Showcase (720p)",
+  "id": "ClassicArtsShowcase.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "MasterChef",
+  "id": "MasterChef.us@Brazil",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "6077045b6031bd00078de127"
+ },
+ {
+  "nombre": "The Pet Collective Mexico (720p)",
+  "id": "ThePetCollective.us@Mexico",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Radio Clasica TV (720p)",
+  "id": "RadioClasicaTV.bo@SD",
+  "grupo": "Chile",
+  "pluto": ""
+ },
+ {
+  "nombre": "Azteca Deportes Network (720p)",
+  "id": "AztecaDeportesNetwork.mx@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Sky Sports 2 (1080p)",
+  "id": "SkySports2.mx@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Sky Sports 1 (1080p)",
+  "id": "SkySports1.mx@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Al Jazeera English HD (576p)",
+  "id": "AlJazeera.qa@EnglishHD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Al Jazeera English (1080p)",
+  "id": "AlJazeera.qa@English",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Panamericana TV (1080p)",
+  "id": "PanamericanaTV.pe@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Cubavision Internacional (1080p)",
+  "id": "CubavisionInternacional.cu@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "South Park Version Original",
+  "id": "SouthParkVersionOriginal.de@ES",
+  "grupo": "Animación y Comedia",
+  "pluto": "63d7a8e5a9957100086bfc23"
+ },
+ {
+  "nombre": "Love Nature (1080p)",
+  "id": "LoveNature.ca@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Love Nature HD (1080p)",
+  "id": "LoveNature.ca@HD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Historia HD (1080p)",
+  "id": "Historia.es@HD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Historia (1080p)",
+  "id": "Historia.es@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Crimen & Historia (720p)",
+  "id": "CrimenHistoria.es@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "64ddcbb14c5ed80008fad416"
+ },
+ {
+  "nombre": "Historia Y Vida (720p)",
+  "id": "HistoriaYVida.es@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "67517f923a61d40008c451f0"
+ },
+ {
+  "nombre": "History Latin America South",
+  "id": "HistoryLatinAmerica.us@South",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Historia Y Vida (720p) (1)",
+  "id": "HistoriaYVida.es@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "67517f923a61d40008c451f0"
+ },
+ {
+  "nombre": "Pluto TV Animales",
+  "id": "PlutoTVAnimales.de@ES",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "600ae6a78d801e0007117d21"
+ },
+ {
+  "nombre": "Archivos Forenses",
+  "id": "ArchivosForenses.us@Spain",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5f984f4a09e92d0007d74647"
+ },
+ {
+  "nombre": "Forensic Files",
+  "id": "ForensicFiles.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "62e92392a3e6270007f562e8"
+ },
+ {
+  "nombre": "Misterios sin resolver",
+  "id": "Misteriossinresolver.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5f610042272f68000867685b"
+ },
+ {
+  "nombre": "DMAX (Spain)",
+  "id": "DMAX.es@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Fierro a Fondo TV (1080p)",
+  "id": "FierroaFondoTV.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Gasolina",
+  "id": "PlutoTVGasolina.de@ES",
+  "grupo": "Deportes",
+  "pluto": "65bd0f53dc10a40008e68b96"
+ },
+ {
+  "nombre": "Pluto TV Gore & Slasher",
+  "id": "PlutoTVGoreSlasher.de@ES",
+  "grupo": "Cine y Series",
+  "pluto": "66b0dfa1d512590008bfa7fd"
+ },
+ {
+  "nombre": "Pluto TV Motor (Germany)",
+  "id": "PlutoTVMotor.de@ES",
+  "grupo": "Deportes",
+  "pluto": "6080345ebb49b90007ce0baf"
+ },
+ {
+  "nombre": "Sundance TV (Spain)",
+  "id": "SundanceTV.es@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Los Asesinatos de Midsomer",
+  "id": "LosAsesinatosdeMidsomer.us@Spain",
+  "grupo": "Cine y Series",
+  "pluto": "5f1aca8310a30e00074fab92"
+ },
+ {
+  "nombre": "El Comisario",
+  "id": "ElComisario.us@Spain",
+  "grupo": "Cine y Series",
+  "pluto": "60c343007bcabe0007242aa6"
+ },
+ {
+  "nombre": "Curro Jimenez",
+  "id": "CurroJimenez.us@Spain",
+  "grupo": "Cine y Series",
+  "pluto": "5f1acd36779de70007a680d1"
+ },
+ {
+  "nombre": "Los archivos del FBI",
+  "id": "LosarchivosdelFBI.us@Spain",
+  "grupo": "Cine y Series",
+  "pluto": "5f1acbed25948a0007ffbe65"
+ },
+ {
+  "nombre": "Pluto TV Series criminales",
+  "id": "PlutoTVSeriescriminales.de@ES",
+  "grupo": "Cine y Series",
+  "pluto": "65cf6ab58145cb0008129ca8"
+ },
+ {
+  "nombre": "BBC Drama (1080p)",
+  "id": "BBCDrama.uk@Spain",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Empenos a lo bestia",
+  "id": "Empenosalobestia.us@Spain",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "60218baa464ef900073168c1"
+ },
+ {
+  "nombre": "El encantador de perros",
+  "id": "Elencantadordeperros.us@Spain",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "60e45687313c5f0007bc8e94"
+ },
+ {
+  "nombre": "Pluto TV Dog el cazarrecompensas",
+  "id": "PlutoTVDogelcazarrecompensas.us@SD",
+  "grupo": "Documentales, Cultura y Viajes",
+  "pluto": "5f9992c685a2a80007fa414a"
+ },
+ {
+  "nombre": "Pluto TV Dramas Coreanos",
+  "id": "PlutoTVDramasCoreanos.us@LatAm",
+  "grupo": "Internacional",
+  "pluto": "6185a9a88b2ce30007de5128"
+ },
+ {
+  "nombre": "Pluto TV K-Drama",
+  "id": "PlutoTVKDrama.de@ES",
+  "grupo": "Internacional",
+  "pluto": "6475bfec536e0c0008858e9f"
+ },
+ {
+  "nombre": "Pluto TV Western ES",
+  "id": "PlutoTVWestern.de@ES",
+  "grupo": "Cine y Series",
+  "pluto": "6385e82900ab2e000768a058"
+ },
+ {
+  "nombre": "Cine Western (Spain) (1080p)",
+  "id": "CineWestern.es@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Pluto TV Invasion Alien",
+  "id": "PlutoTVInvasionAlien.de@ES",
+  "grupo": "Cine y Series",
+  "pluto": "654a35ce346f420008d5c36e"
+ },
+ {
+  "nombre": "Pluto TV Estrellas de Accion",
+  "id": "PlutoTVEstrellasdeAccion.us@SD",
+  "grupo": "Cine y Series",
+  "pluto": "5e972a21ad709d00074195ba"
+ },
+ {
+  "nombre": "Pluto TV Catastrofes",
+  "id": "PlutoTVCatastrofes.de@ES",
+  "grupo": "Cine y Series",
+  "pluto": "645a309c5a0cd5000873f609"
+ },
+ {
+  "nombre": "Cine Friki (1080p)",
+  "id": "CineFriki.es@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Eurochannel",
+  "id": "Eurochannel.uk@SD",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Vaya semanita",
+  "id": "Vayasemanita.us@Spain",
+  "grupo": "Animación y Comedia",
+  "pluto": "5f28009b150b2500077766b8"
+ },
+ {
+  "nombre": "Comedia a lo bestia de Pluto TV",
+  "id": "ComediaalobestiadePlutoTV.de@ES",
+  "grupo": "Animación y Comedia",
+  "pluto": "68de3db35fc0afe85de0b843"
+ },
+ {
+  "nombre": "Pluto TV Comedia made in Spain",
+  "id": "PlutoTVComediamadeinSpain.de@ES",
+  "grupo": "Animación y Comedia",
+  "pluto": "5f1abce155a03d0007718834"
+ },
+ {
+  "nombre": "Clan (1080p)",
+  "id": "Clan.es@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Clan Internacional (1080p)",
+  "id": "ClanInternacional.es@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Shin-chan (720p)",
+  "id": "Shinchan.us@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Doraemon (720p)",
+  "id": "Doraemon.us@SD",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Detective Conan",
+  "id": "DetectiveConan.us@Spain",
+  "grupo": "Animación y Comedia",
+  "pluto": "629a066860ef810008267b70"
+ },
+ {
+  "nombre": "Mr Bean Animated ES (1080p)",
+  "id": "MrBeanAnimated.uk@ES",
+  "grupo": "Animación y Comedia",
+  "pluto": ""
+ },
+ {
+  "nombre": "Stingray Classica (1080p)",
+  "id": "StingrayClassica.ca@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Stingray iConcerts HD",
+  "id": "StingrayiConcerts.ca@HD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Totalmusic 80s (720p)",
+  "id": "Totalmusic80s.uk@HD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Totalmusic 2000s (720p)",
+  "id": "Totalmusic2000s.uk@HD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Totalmusic Dance (720p)",
+  "id": "TotalmusicDance.uk@HD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Totalmusic Concerts (720p)",
+  "id": "TotalmusicConcerts.uk@HD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Totalmusic (1080p)",
+  "id": "Totalmusic.uk@HD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "Concert Channel (720p)",
+  "id": "ConcertChannel.us@SD",
+  "grupo": "Música",
+  "pluto": ""
+ },
+ {
+  "nombre": "MTV en Espanol",
+  "id": "MTVenEspanol.us@SD",
+  "grupo": "Música",
+  "pluto": "5cf96d351652631e36d4331f"
+ },
+ {
+  "nombre": "DAZN F1 (1080p)",
+  "id": "DAZNF1.uk@Spain",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Eurosport 2 Spain (1080p)",
+  "id": "Eurosport2.fr@Spain",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Eurosport 1 Spain (576p)",
+  "id": "Eurosport1.fr@Spain",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "ESPN Deportes HD (720p)",
+  "id": "ESPNDeportes.us@HD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "Fox Deportes (720p)",
+  "id": "FoxDeportes.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "beIN SPORTS XTRA en Espanol (1080p)",
+  "id": "beINSPORTSXTRAenEspanol.us@SD",
+  "grupo": "Deportes",
+  "pluto": ""
+ },
+ {
+  "nombre": "La 2 (720p)",
+  "id": "La2.es@SD",
+  "grupo": "Internacional",
+  "pluto": ""
+ }
+]

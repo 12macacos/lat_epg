@@ -1,0 +1,4 @@
+EPG A MEDIDA - archivos de este paquete
+  armar_epg.py              el programa que arma la guía
+  canales_epg.json          tu lista de canales (nombre + id), sin URLs ni tokens
+  .github/workflows/epg.yml la tarea automática de GitHub (corre sola todos los días)
