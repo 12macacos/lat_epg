@@ -300,12 +300,6 @@
   "pluto": ""
  },
  {
-  "nombre": "Universal TV Latin America (1080p)",
-  "id": "UniversalTVLatinAmerica.us@Panregional",
-  "grupo": "Cine y Series",
-  "pluto": ""
- },
- {
   "nombre": "Studio Universal Latin America (1080p)",
   "id": "StudioUniversalLatinAmerica.us@Panregional",
   "grupo": "Cine y Series",
@@ -2427,6 +2421,18 @@
   "nombre": "La 2 (720p)",
   "id": "La2.es@SD",
   "grupo": "Internacional",
+  "pluto": ""
+ },
+ {
+  "nombre": "Universal TV Latin America Colombia (1080p)",
+  "id": "UniversalTVLatinAmerica.us@Colombia",
+  "grupo": "Cine y Series",
+  "pluto": ""
+ },
+ {
+  "nombre": "Universal TV Latin America (1080p) (1)",
+  "id": "UniversalTVLatinAmerica.us@Panregional",
+  "grupo": "Cine y Series",
   "pluto": ""
  }
 ]
