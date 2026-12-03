@@ -2,8 +2,8 @@ name: Actualizar EPG
 
 on:
   schedule:
-    - cron: "30 8 * * *"      # todos los días 08:30 UTC (05:30 en Chile)
-  workflow_dispatch: {}        # botón "Run workflow" para correrlo a mano
+    - cron: "30 8 * * *"
+  workflow_dispatch: {}
   push:
     paths: ["canales_epg.json", "armar_epg.py", ".github/workflows/epg.yml"]
 
